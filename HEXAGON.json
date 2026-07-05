@@ -1,0 +1,41 @@
+{
+    "name": "HEXAGON",
+    "subtitle": "HEXAGON Roblox revival",
+    "description": "You can find the HEXAGON Roblox 2015 revival here.",
+    "iconURL": "https://github.com/baelieleyland/hexagonmobilerepo/blob/main/EB63632C-C1F9-4A33-9209-EEDBC81966EC.jpeg?raw=true",
+    "headerURL": "https://github.com/baelieleyland/hexagonmobilerepo/blob/main/EB63632C-C1F9-4A33-9209-EEDBC81966EC.jpeg?raw=true",
+    "website": "https://hexagon.pw",
+    "tintColor": "#000000",
+    "featuredApps": [
+        "com.roblox.robloxmobile",
+    ],
+    "apps": [
+        {
+            "name": "HEXAGON",
+            "bundleIdentifier": "com.roblox.robloxmobile",
+            "developerName": "HEXAGON",
+            "subtitle": "2015",
+            "localizedDescription": "You can find the 2015 version here",
+            "iconURL": "https://github.com/baelieleyland/hexagonmobilerepo/blob/main/183E3D3A-BB89-44AF-A7BC-6DDFC2BC6CE1.png?raw=true",
+            "tintColor": "#FFFFFF",
+            "screenshots": [
+                "https://github.com/baelieleyland/hexagonmobilerepo/blob/main/0F6F4204-5724-417C-9793-9B491CEF16F5.png?raw=true",
+                "https://github.com/baelieleyland/hexagonmobilerepo/blob/main/5E1F8953-D4F8-49C1-8BC8-D3E49A6C4CC6.png?raw=true",
+                {
+                    "imageURL": "https://github.com/baelieleyland/hexagonmobilerepo/blob/main/A29B16E6-B309-4FF8-9F1F-21E6EB2D5952.png?raw=true",
+                    "width": 1334,
+                    "height": 750
+                }
+            ],
+            "versions": [
+                {
+                    "version": "2.205.61876,
+                    "date": "2015-01-01T09:00:00-08:00",
+                    "size": 55810000,
+                    "downloadURL": "https://github.com/TheGuyWhoIsIdiot/HexagonMobile/raw/refs/heads/main/iPhoneOS/Hexagon2015.ipa",
+                    "localizedDescription": "ROBLOX 2015.",
+                    "minOSVersion": "7.0"
+                }
+        }
+    ]
+}
